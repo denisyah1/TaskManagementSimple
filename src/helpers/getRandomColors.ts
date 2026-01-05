@@ -11,7 +11,7 @@ const colors: { [key: string]: Color } = {
 	indigo: { bg: "#e0e7ff", text: "#4f46e5" },
 	cyan: { bg: "#cffafe", text: "#0891b2" },
 	lime: { bg: "#ecfccb", text: "#65a30d" },
-	amber: { bg: "#fef3c7", text: "#d97706" },
+	amber: { bg: "#fef3c7", text: "#da1206" },
 };
 
 export const getRandomColors = (): Color => {
